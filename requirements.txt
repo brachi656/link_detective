@@ -1,0 +1,8 @@
+anthropic
+claude-agent-sdk
+langgraph
+requests
+beautifulsoup4
+python-dotenv
+streamlit
+truststore
